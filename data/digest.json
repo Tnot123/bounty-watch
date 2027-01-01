@@ -1,1 +1,1 @@
-{"last":"2026-12-31","pending":[{"d":"2027-01-01","t":"scope-","k":"h1:8x8-bounty","n":"8x8","u":"https://hackerone.com/8x8-bounty","x":"scope removed: sso.8x8.com, vcc-*.8x8.com","a":["sso.8x8.com","vcc-*.8x8.com"],"f":"scope","b":1},{"d":"2027-01-01","t":"scope+","k":"h1:8x8-bounty","n":"8x8","u":"https://hackerone.com/8x8-bounty","x":"out-of-scope added: sso.8x8.com, vcc-*.8x8.com","a":["sso.8x8.com","vcc-*.8x8.com"],"f":"out-of-scope","b":1}]}
+{"last":"2027-01-01","pending":[]}
